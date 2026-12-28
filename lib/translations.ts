@@ -11,6 +11,7 @@ export const translations = {
       experience: "បទពិសោធន៍",
       contact: "ទំនាក់ទំនង",
       social: "បណ្តាញសង្គម",
+      docs: "ឯកសារ",
     },
     // Hero
     hero: {
@@ -116,6 +117,31 @@ export const translations = {
       title: "បណ្តាញសង្គម",
       subtitle: "ភ្ជាប់ទំនាក់ទំនងជាមួយខ្ញុំតាមរយៈបណ្តាញសង្គមផ្សេងៗ",
       followMe: "តាមដានខ្ញុំ",
+    },
+    // Docs
+    docs: {
+      badge: "មគ្គុទ្ទេសក៍សិក្សា និងឯកសារបច្ចេកទេស",
+      title: "ឯកសារតាមមុខជំនាញ",
+      subtitle: "សៀវភៅណែនាំបច្ចេកទេស និងគោលការណ៍អភិវឌ្ឍន៍កម្មវិធីតាមជំនាញនីមួយៗ រៀបចំដោយ មល រីណា។",
+      searchPlaceholder: "ស្វែងរកប្រធានបទ ឬបច្ចេកវិទ្យា...",
+      majorsLabel: "មុខជំនាញ",
+      topicsCount: "ប្រធានបទ",
+      keyConcepts: "គោលគំនិតសំខាន់ៗ",
+      codeExample: "ឧទាហរណ៍កូដ",
+      bestPractices: "ការអនុវត្តល្អបំផុត",
+      copy: "ចម្លង",
+      copied: "បានចម្លង",
+      noResults: "រកមិនឃើញប្រធានបទដែលត្រូវនឹងការស្វែងរករបស់អ្នកទេ។",
+      previousMajor: "ជំនាញមុន",
+      nextMajor: "ជំនាញបន្ទាប់",
+      resourcesLabel: "ឯកសារ និងប្រភពយោង",
+      openDocument: "បើកឯកសារ",
+      chaptersLabel: "ជំពូកមេរៀន",
+      chapterPrefix: "ជំពូក",
+      openDrive: "បើក Drive",
+      comingSoon: "នឹងបន្ថែមឆាប់ៗ",
+      preview: "មើលឯកសារ",
+      closePreview: "បិទ",
     }
   },
   en: {
@@ -128,6 +154,7 @@ export const translations = {
       experience: "Experience",
       contact: "Contact",
       social: "Social",
+      docs: "Docs",
     },
     // Hero
     hero: {
@@ -233,6 +260,31 @@ export const translations = {
       title: "Social Networks",
       subtitle: "Connect with me across various social media platforms",
       followMe: "Follow Me",
+    },
+    // Docs
+    docs: {
+      badge: "Developer Knowledge Base",
+      title: "Engineering Docs by Major",
+      subtitle: "Structured learning guides and production references across Fundamental Web Dev, Modern Frontend, Backend, Database & Mobile.",
+      searchPlaceholder: "Search topics, frameworks, or concepts...",
+      majorsLabel: "Majors",
+      topicsCount: "topics",
+      keyConcepts: "Key Concepts",
+      codeExample: "Code Example",
+      bestPractices: "Best Practices",
+      copy: "Copy",
+      copied: "Copied",
+      noResults: "No documentation topics match your search.",
+      previousMajor: "Previous Major",
+      nextMajor: "Next Major",
+      resourcesLabel: "Documents & Resources",
+      openDocument: "Open Document",
+      chaptersLabel: "Course Chapters (Google Drive)",
+      chapterPrefix: "Chapter",
+      openDrive: "Open Drive",
+      comingSoon: "Link coming soon",
+      preview: "Preview",
+      closePreview: "Close",
     }
   }
 }
