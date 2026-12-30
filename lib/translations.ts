@@ -117,6 +117,11 @@ export const translations = {
       title: "បណ្តាញសង្គម",
       subtitle: "ភ្ជាប់ទំនាក់ទំនងជាមួយខ្ញុំតាមរយៈបណ្តាញសង្គមផ្សេងៗ",
       followMe: "តាមដានខ្ញុំ",
+      connectWithMe: "ភ្ជាប់ទំនាក់ទំនងជាមួយខ្ញុំ",
+      clickToVisit: "ចុចដើម្បីចូលមើល",
+      bankQrCode: "ABA Pay QR Code",
+      scanToPay: "ស្កេនដើម្បីទូទាត់ប្រាក់",
+      backToHome: "ត្រឡប់ទៅទំព័រដើម",
     },
     // Docs
     docs: {
@@ -260,6 +265,11 @@ export const translations = {
       title: "Social Networks",
       subtitle: "Connect with me across various social media platforms",
       followMe: "Follow Me",
+      connectWithMe: "Connect With Me",
+      clickToVisit: "Click to visit",
+      bankQrCode: "ABA Pay QR Code",
+      scanToPay: "Scan to pay",
+      backToHome: "Back to Home",
     },
     // Docs
     docs: {

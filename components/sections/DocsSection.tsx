@@ -255,6 +255,7 @@ export function DocsSection() {
                               <iframe
                                 src={toDrivePreviewUrl(ch.driveUrl)}
                                 title={`${chapterTitle} - ${chapterSubtitle}`}
+                                loading="lazy"
                                 className="block w-full h-[230px] border-0 bg-slate-100 dark:bg-slate-950"
                                 allow="autoplay"
                               />
